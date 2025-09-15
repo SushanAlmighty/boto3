@@ -1,0 +1,12 @@
+{
+    "Records": [{
+        "s3": {
+            "bucket": {
+                "name": "sk-billing-processed-s3"
+            },
+            "object": {
+                "key": "billing_data_meat_june_2023.csv"
+            }
+        }
+    }]
+}

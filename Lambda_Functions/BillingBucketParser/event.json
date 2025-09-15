@@ -1,0 +1,12 @@
+{
+    "Records": [{
+        "s3": {
+            "bucket": {
+                "name": "dct-billing-sk"
+            },
+            "object": {
+                "key": "billing_data_dairy_may_2023.csv"
+            }
+        }
+    }]
+}

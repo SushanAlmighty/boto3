@@ -1,0 +1,5 @@
+{
+    "Records": [{
+        "body": " {\"Message\": \"Lambda function failed to reach international taxes API for 'sk-billing-files' bucket and file 'billing_data_meat_june_2023.csv'.\"}"
+    }]
+}
